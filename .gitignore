@@ -1,0 +1,7 @@
+mlruns/
+mlflow.db
+output/
+.prefect/
+*.parquet
+.ipynb_checkpoints/
+__pycache__/
