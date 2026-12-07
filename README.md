@@ -21,3 +21,6 @@ docker run --rm -v "$PWD/02-experiment-tracking:/work" hw-mlflow \
 ```
 
 Data is read straight from the NYC TLC trip-record files (`d37ci6vzurychx.cloudfront.net/trip-data/`). `model.bin` in modules 4 and 6 is the model shipped with the course.
+
+## Screenshots
+One screenshot per executed notebook is in `screenshots/` (warnings hidden, outputs as run).
